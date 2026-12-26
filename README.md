@@ -2,9 +2,15 @@
 
 **M-VAVE FM-1** でコードを打ち込むと、ベース、アルペジオ、ドラムがその進行に合わせて動きます。コードごとに発音の位置を変えて、4トラックのループを作れる非公式ファームウェアです。
 
-[ダウンロード / Releases](https://github.com/obakechang/OBAKE-SLOOP/releases) · [日本語操作ガイド](MANUAL-ja.md) · [不具合報告 / Issues](https://github.com/obakechang/OBAKE-SLOOP/issues)
+[ダウンロード / Downloads](#ダウンロード--downloads) · [日本語操作ガイド](MANUAL-ja.md) · [不具合報告 / Issues](https://github.com/obakechang/OBAKE-SLOOP/issues)
 
 > **更新前に作業中の曲を保存してください。** 別バージョンからの初回起動は空のプロジェクトで始まり、以前のオートセーブが上書きされます。A〜Dに保存し、必要なデータをバックアップしてください。
+
+## ダウンロード / Downloads
+
+- **ファームウェア / Firmware:** [OBAKE-SLOOP 0.9.13-fix2 (.fwsc)](OBAKE-SLOOP-0.9.13-fix2.fwsc) を開き、右上のダウンロードボタン（Download raw file）を押してください。 / Open the file page and select **Download raw file**.
+- **PDFマニュアル / PDF manuals:** [日本語](OBAKE-SLOOP-0.9.13-fix2_User_Manual_JP.pdf) · [English](OBAKE-SLOOP-0.9.13-fix2_User_Manual_EN.pdf)
+- **対応ソース / Corresponding source:** このリポジトリのReleasesにはまだ掲載されていません。 / Not yet listed under Releases.
 
 ## 最初の4小節
 
@@ -21,6 +27,6 @@ Unofficial four-track groovebox firmware for the M-VAVE FM-1. Enter a chord prog
 
 ## Firmware & source
 
-In Releases, use the **.fwsc** file for the FM-1. For the complete corresponding source, download **OBAKE-SLOOP-0.9.13-fix2-source.zip** from the release assets. GitHub’s automatic source archives contain only this documentation. On macOS, extract the full package, start Docker Desktop and run `Build.command`. Screen examples are in `Screens/`.
+The **.fwsc** file above is for the FM-1. GitHub’s automatic source archives for this repository are not the corresponding firmware source.
 
 Based on [SLOOP 2.8.5](https://github.com/isod89/sloop-fm1) and [Felucca](https://github.com/hugelton/Felucca) by Leo Kuroshita / Hügelton Instruments. Firmware code is GPL-3.0-only. See `src/LICENSE`, `src/LICENSING.md` and `src/LICENSES/` in the full package for credits and separate asset terms.
